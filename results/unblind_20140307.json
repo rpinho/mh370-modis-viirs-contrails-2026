@@ -1,0 +1,384 @@
+{
+  "target_date": "2014-03-07",
+  "thresholds": {
+    "joint_z_thresh": 2.5,
+    "joint_dBTD_min_k": 0.2,
+    "calibrated_fpr": 0.0016666666666666668
+  },
+  "corridors": {
+    "corridor_R_radar": {
+      "description": "Confirmed Military Radar (Penang->MEKAR)",
+      "sensors": {
+        "VIIRS": {
+          "advected_center_lat": 5.904,
+          "advected_center_lon": 98.002,
+          "advected_bearing_deg": 110.0,
+          "mean_contrail_age_min": 46.0,
+          "valid_frac": 1.0,
+          "cloud_frac_260": 0.0,
+          "cloud_frac_235": 0.0,
+          "fl350_p_persist_rhi100": 0.0,
+          "fl350_p_persist_rhi90": 0.0,
+          "fl390_p_persist_rhi100": 0.0,
+          "calibrated_tpr_dBTD08": 0.889,
+          "calibrated_tpr_dBTD12": 0.939,
+          "detected_center": false,
+          "detected_scan": false,
+          "bf_strict_rhi100": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "bf_mod_rhi90": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "orthogonal_ctrl_z_A1": 1.455,
+          "orthogonal_ctrl_z_A2": 0.747,
+          "center_z_A1": -0.0098,
+          "center_delta_btd_A1": 0.0494,
+          "center_z_A2": 0.6082,
+          "center_delta_btd_A2": 0.0397,
+          "scan_max_z_A1": 1.723,
+          "scan_max_delta_btd_A1": 0.0413,
+          "scan_best_offset_A1_km": 20.0,
+          "scan_best_dbearing_A1_deg": 10.0,
+          "scan_max_z_A2": 1.6094,
+          "scan_max_delta_btd_A2": 0.0444,
+          "scan_best_offset_A2_km": 20.0,
+          "scan_best_dbearing_A2_deg": 10.0
+        },
+        "MODIS": {
+          "advected_center_lat": 5.89,
+          "advected_center_lon": 97.953,
+          "advected_bearing_deg": 110.3,
+          "mean_contrail_age_min": 60.0,
+          "valid_frac": 1.0,
+          "cloud_frac_260": 0.0,
+          "cloud_frac_235": 0.0,
+          "fl350_p_persist_rhi100": 0.0,
+          "fl350_p_persist_rhi90": 0.0,
+          "fl390_p_persist_rhi100": 0.0,
+          "calibrated_tpr_dBTD08": 0.889,
+          "calibrated_tpr_dBTD12": 0.939,
+          "detected_center": false,
+          "detected_scan": false,
+          "bf_strict_rhi100": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "bf_mod_rhi90": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "orthogonal_ctrl_z_A1": -0.412,
+          "orthogonal_ctrl_z_A2": -0.421,
+          "center_z_A1": 0.4744,
+          "center_delta_btd_A1": 0.0309,
+          "center_z_A2": 0.6178,
+          "center_delta_btd_A2": 0.0266,
+          "scan_max_z_A1": 0.9039,
+          "scan_max_delta_btd_A1": -0.0104,
+          "scan_best_offset_A1_km": -10.0,
+          "scan_best_dbearing_A1_deg": 5.0,
+          "scan_max_z_A2": 1.3235,
+          "scan_max_delta_btd_A2": 0.0265,
+          "scan_best_offset_A2_km": 20.0,
+          "scan_best_dbearing_A2_deg": 10.0
+        }
+      }
+    },
+    "corridor_S_swath": {
+      "description": "Southern FMT Corridor (in-swath 18:22-19:15Z)",
+      "sensors": {
+        "VIIRS": {
+          "advected_center_lat": 5.998,
+          "advected_center_lon": 94.681,
+          "advected_bearing_deg": 38.2,
+          "mean_contrail_age_min": 16.9,
+          "valid_frac": 1.0,
+          "cloud_frac_260": 0.0,
+          "cloud_frac_235": 0.0,
+          "fl350_p_persist_rhi100": 0.0,
+          "fl350_p_persist_rhi90": 0.0,
+          "fl390_p_persist_rhi100": 0.0,
+          "calibrated_tpr_dBTD08": 0.889,
+          "calibrated_tpr_dBTD12": 0.927,
+          "detected_center": false,
+          "detected_scan": false,
+          "bf_strict_rhi100": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "bf_mod_rhi90": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "orthogonal_ctrl_z_A1": 0.618,
+          "orthogonal_ctrl_z_A2": -0.331,
+          "center_z_A1": -1.5885,
+          "center_delta_btd_A1": -0.0082,
+          "center_z_A2": -0.5531,
+          "center_delta_btd_A2": -0.0111,
+          "scan_max_z_A1": 0.9326,
+          "scan_max_delta_btd_A1": 0.0102,
+          "scan_best_offset_A1_km": -10.0,
+          "scan_best_dbearing_A1_deg": -5.0,
+          "scan_max_z_A2": 0.8426,
+          "scan_max_delta_btd_A2": 0.0169,
+          "scan_best_offset_A2_km": 10.0,
+          "scan_best_dbearing_A2_deg": 5.0
+        },
+        "MODIS": {
+          "advected_center_lat": 5.018,
+          "advected_center_lon": 94.439,
+          "advected_bearing_deg": 27.6,
+          "mean_contrail_age_min": 23.3,
+          "valid_frac": 1.0,
+          "cloud_frac_260": 0.035,
+          "cloud_frac_235": 0.02,
+          "fl350_p_persist_rhi100": 0.0,
+          "fl350_p_persist_rhi90": 0.0,
+          "fl390_p_persist_rhi100": 0.0,
+          "calibrated_tpr_dBTD08": 0.915,
+          "calibrated_tpr_dBTD12": 0.935,
+          "detected_center": false,
+          "detected_scan": false,
+          "bf_strict_rhi100": {
+            "BF_10_given_persistent": 0.08538394433133943,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "bf_mod_rhi90": {
+            "BF_10_given_persistent": 0.08538394433133943,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "orthogonal_ctrl_z_A1": 1.661,
+          "orthogonal_ctrl_z_A2": 0.586,
+          "center_z_A1": -0.3073,
+          "center_delta_btd_A1": -0.0031,
+          "center_z_A2": -0.1942,
+          "center_delta_btd_A2": -0.0039,
+          "scan_max_z_A1": 1.461,
+          "scan_max_delta_btd_A1": 0.0044,
+          "scan_best_offset_A1_km": -10.0,
+          "scan_best_dbearing_A1_deg": 10.0,
+          "scan_max_z_A2": 0.6749,
+          "scan_max_delta_btd_A2": 0.0135,
+          "scan_best_offset_A2_km": 10.0,
+          "scan_best_dbearing_A2_deg": 10.0
+        }
+      }
+    },
+    "corridor_N_swath": {
+      "description": "Northern Andaman Corridor (in-swath 18:22-19:15Z)",
+      "sensors": {
+        "VIIRS": {
+          "advected_center_lat": 7.532,
+          "advected_center_lon": 94.854,
+          "advected_bearing_deg": 124.0,
+          "mean_contrail_age_min": 16.9,
+          "valid_frac": 1.0,
+          "cloud_frac_260": 0.0,
+          "cloud_frac_235": 0.0,
+          "fl350_p_persist_rhi100": 0.0,
+          "fl350_p_persist_rhi90": 0.0,
+          "fl390_p_persist_rhi100": 0.0,
+          "calibrated_tpr_dBTD08": 0.889,
+          "calibrated_tpr_dBTD12": 0.927,
+          "detected_center": false,
+          "detected_scan": false,
+          "bf_strict_rhi100": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "bf_mod_rhi90": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "orthogonal_ctrl_z_A1": 1.07,
+          "orthogonal_ctrl_z_A2": 0.64,
+          "center_z_A1": -0.8944,
+          "center_delta_btd_A1": -0.0039,
+          "center_z_A2": 0.1376,
+          "center_delta_btd_A2": 0.0028,
+          "scan_max_z_A1": 1.961,
+          "scan_max_delta_btd_A1": 0.0257,
+          "scan_best_offset_A1_km": 20.0,
+          "scan_best_dbearing_A1_deg": -5.0,
+          "scan_max_z_A2": 1.4978,
+          "scan_max_delta_btd_A2": 0.03,
+          "scan_best_offset_A2_km": 20.0,
+          "scan_best_dbearing_A2_deg": -10.0
+        },
+        "MODIS": {
+          "advected_center_lat": 8.032,
+          "advected_center_lon": 94.128,
+          "advected_bearing_deg": 123.9,
+          "mean_contrail_age_min": 23.3,
+          "valid_frac": 1.0,
+          "cloud_frac_260": 0.0,
+          "cloud_frac_235": 0.0,
+          "fl350_p_persist_rhi100": 0.0,
+          "fl350_p_persist_rhi90": 0.0,
+          "fl390_p_persist_rhi100": 0.0,
+          "calibrated_tpr_dBTD08": 0.915,
+          "calibrated_tpr_dBTD12": 0.935,
+          "detected_center": false,
+          "detected_scan": false,
+          "bf_strict_rhi100": {
+            "BF_10_given_persistent": 0.08538394433133943,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "bf_mod_rhi90": {
+            "BF_10_given_persistent": 0.08538394433133943,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "orthogonal_ctrl_z_A1": 0.43,
+          "orthogonal_ctrl_z_A2": 0.197,
+          "center_z_A1": 0.0481,
+          "center_delta_btd_A1": 0.002,
+          "center_z_A2": -0.0075,
+          "center_delta_btd_A2": -0.0002,
+          "scan_max_z_A1": 1.4235,
+          "scan_max_delta_btd_A1": 0.0096,
+          "scan_best_offset_A1_km": -20.0,
+          "scan_best_dbearing_A1_deg": -5.0,
+          "scan_max_z_A2": 1.8003,
+          "scan_max_delta_btd_A2": 0.036,
+          "scan_best_offset_A2_km": 20.0,
+          "scan_best_dbearing_A2_deg": -10.0
+        }
+      }
+    },
+    "positive_ctrl_N571": {
+      "description": "Positive Control Commercial Airway N571/P628",
+      "sensors": {
+        "VIIRS": {
+          "advected_center_lat": 6.54,
+          "advected_center_lon": 97.785,
+          "advected_bearing_deg": 123.4,
+          "mean_contrail_age_min": 11.4,
+          "valid_frac": 1.0,
+          "cloud_frac_260": 0.0,
+          "cloud_frac_235": 0.0,
+          "fl350_p_persist_rhi100": 0.0,
+          "fl350_p_persist_rhi90": 0.0,
+          "fl390_p_persist_rhi100": 0.0,
+          "calibrated_tpr_dBTD08": 0.889,
+          "calibrated_tpr_dBTD12": 0.927,
+          "detected_center": false,
+          "detected_scan": false,
+          "bf_strict_rhi100": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "bf_mod_rhi90": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "orthogonal_ctrl_z_A1": 0.505,
+          "orthogonal_ctrl_z_A2": -0.803,
+          "center_z_A1": 0.5152,
+          "center_delta_btd_A1": 0.036,
+          "center_z_A2": 2.4689,
+          "center_delta_btd_A2": 0.0704,
+          "scan_max_z_A1": 2.2073,
+          "scan_max_delta_btd_A1": 0.0674,
+          "scan_best_offset_A1_km": 20.0,
+          "scan_best_dbearing_A1_deg": -5.0,
+          "scan_max_z_A2": 3.3411,
+          "scan_max_delta_btd_A2": 0.0682,
+          "scan_best_offset_A2_km": 0.0,
+          "scan_best_dbearing_A2_deg": -10.0
+        },
+        "MODIS": {
+          "advected_center_lat": 7.064,
+          "advected_center_lon": 96.939,
+          "advected_bearing_deg": 123.4,
+          "mean_contrail_age_min": 19.1,
+          "valid_frac": 1.0,
+          "cloud_frac_260": 0.0,
+          "cloud_frac_235": 0.0,
+          "fl350_p_persist_rhi100": 0.0,
+          "fl350_p_persist_rhi90": 0.0,
+          "fl390_p_persist_rhi100": 0.0,
+          "calibrated_tpr_dBTD08": 0.889,
+          "calibrated_tpr_dBTD12": 0.927,
+          "detected_center": false,
+          "detected_scan": false,
+          "bf_strict_rhi100": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "bf_mod_rhi90": {
+            "BF_10_given_persistent": 0.11072393944078408,
+            "BF_eff_thermo_weighted": 1.0
+          },
+          "orthogonal_ctrl_z_A1": -0.587,
+          "orthogonal_ctrl_z_A2": -0.069,
+          "center_z_A1": 1.3148,
+          "center_delta_btd_A1": 0.0385,
+          "center_z_A2": 2.2191,
+          "center_delta_btd_A2": 0.0444,
+          "scan_max_z_A1": 3.0583,
+          "scan_max_delta_btd_A1": 0.1442,
+          "scan_best_offset_A1_km": -20.0,
+          "scan_best_dbearing_A1_deg": 10.0,
+          "scan_max_z_A2": 9.0029,
+          "scan_max_delta_btd_A2": 0.1801,
+          "scan_best_offset_A2_km": -20.0,
+          "scan_best_dbearing_A2_deg": 10.0
+        }
+      }
+    }
+  },
+  "off_corridor_nulls_20140307": {
+    "null_ctrl_SIO_west": {
+      "VIIRS": {
+        "lat0": -16.0,
+        "lon0": 86.0,
+        "valid_frac": 1.0,
+        "cloud_frac_260": 0.027,
+        "detected_scan": false,
+        "scan_max_z_A1": 2.605,
+        "scan_max_z_A2": 2.798,
+        "scan_max_delta_btd_A1": 0.053,
+        "scan_max_delta_btd_A2": 0.122
+      },
+      "MODIS": {
+        "lat0": -16.0,
+        "lon0": 86.0,
+        "valid_frac": 1.0,
+        "cloud_frac_260": 0.029,
+        "detected_scan": false,
+        "scan_max_z_A1": 4.716,
+        "scan_max_z_A2": 2.776,
+        "scan_max_delta_btd_A1": 0.068,
+        "scan_max_delta_btd_A2": 0.102
+      }
+    },
+    "null_ctrl_SIO_central": {
+      "VIIRS": {
+        "lat0": -22.0,
+        "lon0": 94.0,
+        "valid_frac": 1.0,
+        "cloud_frac_260": 0.0,
+        "detected_scan": false,
+        "scan_max_z_A1": 2.376,
+        "scan_max_z_A2": 2.628,
+        "scan_max_delta_btd_A1": 0.032,
+        "scan_max_delta_btd_A2": 0.114
+      },
+      "MODIS": {
+        "lat0": -22.0,
+        "lon0": 94.0,
+        "valid_frac": 1.0,
+        "cloud_frac_260": 0.0,
+        "detected_scan": false,
+        "scan_max_z_A1": 2.438,
+        "scan_max_z_A2": 4.389,
+        "scan_max_delta_btd_A1": 0.095,
+        "scan_max_delta_btd_A2": 0.196
+      }
+    }
+  }
+}

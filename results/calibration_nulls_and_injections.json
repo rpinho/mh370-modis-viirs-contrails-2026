@@ -1,0 +1,502 @@
+{
+  "control_days": [
+    "2014-03-01",
+    "2014-03-06",
+    "2014-03-10",
+    "2014-03-14"
+  ],
+  "n_patches_loaded": 31,
+  "n_null_valid": 2400,
+  "n_inj_valid": 2400,
+  "total_trials": 4800,
+  "runtime_sec": 73.55,
+  "null_summary": {
+    "z_A1_median": -0.0515800211689211,
+    "z_A1_p95": 2.0660608720963953,
+    "z_A1_p995": 5.155327317399375,
+    "z_A2_median": -0.006678576270739238,
+    "z_A2_p95": 1.6749792928667557,
+    "z_A2_p995": 3.1962614413308157,
+    "joint_z_thresh": 2.5,
+    "joint_dBTD_min_k": 0.2,
+    "joint_fpr": 0.0016666666666666668,
+    "null_z_A1_std": 1.4944367126527736,
+    "null_z_A2_std": 1.0363038937700622
+  },
+  "tpr_by_amp_age": {
+    "dBTD=0.3K_age=15m": {
+      "n": 120,
+      "tpr_A1": 0.016666666666666666,
+      "tpr_A2": 0.03333333333333333,
+      "tpr_joint": 0.016666666666666666,
+      "mean_z_A1": 12.294093706890548,
+      "mean_z_A2": 4.769040886801313
+    },
+    "dBTD=0.3K_age=30m": {
+      "n": 120,
+      "tpr_A1": 0.041666666666666664,
+      "tpr_A2": 0.025,
+      "tpr_joint": 0.025,
+      "mean_z_A1": 12.158231178694026,
+      "mean_z_A2": 4.815681777489282
+    },
+    "dBTD=0.3K_age=60m": {
+      "n": 120,
+      "tpr_A1": 0.0,
+      "tpr_A2": 0.06666666666666667,
+      "tpr_joint": 0.0,
+      "mean_z_A1": 12.087424052383321,
+      "mean_z_A2": 5.491089556957894
+    },
+    "dBTD=0.3K_age=90m": {
+      "n": 120,
+      "tpr_A1": 0.0,
+      "tpr_A2": 0.05,
+      "tpr_joint": 0.008333333333333333,
+      "mean_z_A1": 9.745784827567572,
+      "mean_z_A2": 5.8631377333531285
+    },
+    "dBTD=0.5K_age=15m": {
+      "n": 120,
+      "tpr_A1": 0.10833333333333334,
+      "tpr_A2": 0.65,
+      "tpr_joint": 0.13333333333333333,
+      "mean_z_A1": 18.503151710713794,
+      "mean_z_A2": 7.513339455693207
+    },
+    "dBTD=0.5K_age=30m": {
+      "n": 120,
+      "tpr_A1": 0.16666666666666666,
+      "tpr_A2": 0.7083333333333334,
+      "tpr_joint": 0.19166666666666668,
+      "mean_z_A1": 18.255387266210878,
+      "mean_z_A2": 7.699617950652898
+    },
+    "dBTD=0.5K_age=60m": {
+      "n": 120,
+      "tpr_A1": 0.7083333333333334,
+      "tpr_A2": 0.7833333333333333,
+      "tpr_joint": 0.7416666666666667,
+      "mean_z_A1": 19.13107738139441,
+      "mean_z_A2": 9.432033451717114
+    },
+    "dBTD=0.5K_age=90m": {
+      "n": 120,
+      "tpr_A1": 0.6416666666666667,
+      "tpr_A2": 0.7833333333333333,
+      "tpr_joint": 0.725,
+      "mean_z_A1": 14.480572650485339,
+      "mean_z_A2": 8.963957903711476
+    },
+    "dBTD=0.8K_age=15m": {
+      "n": 120,
+      "tpr_A1": 0.8416666666666667,
+      "tpr_A2": 0.875,
+      "tpr_joint": 0.8666666666666667,
+      "mean_z_A1": 25.91443579997006,
+      "mean_z_A2": 12.952904743331874
+    },
+    "dBTD=0.8K_age=30m": {
+      "n": 120,
+      "tpr_A1": 0.8583333333333333,
+      "tpr_A2": 0.9083333333333333,
+      "tpr_joint": 0.9166666666666666,
+      "mean_z_A1": 27.04584784828272,
+      "mean_z_A2": 14.46972879213365
+    },
+    "dBTD=0.8K_age=60m": {
+      "n": 120,
+      "tpr_A1": 0.8,
+      "tpr_A2": 0.875,
+      "tpr_joint": 0.8666666666666667,
+      "mean_z_A1": 21.53438776288938,
+      "mean_z_A2": 13.580021136380447
+    },
+    "dBTD=0.8K_age=90m": {
+      "n": 120,
+      "tpr_A1": 0.7916666666666666,
+      "tpr_A2": 0.9,
+      "tpr_joint": 0.8833333333333333,
+      "mean_z_A1": 19.441152557902623,
+      "mean_z_A2": 14.407095334456752
+    },
+    "dBTD=1.2K_age=15m": {
+      "n": 120,
+      "tpr_A1": 0.8833333333333333,
+      "tpr_A2": 0.9,
+      "tpr_joint": 0.9083333333333333,
+      "mean_z_A1": 37.80626241733431,
+      "mean_z_A2": 19.10587550032129
+    },
+    "dBTD=1.2K_age=30m": {
+      "n": 120,
+      "tpr_A1": 0.9166666666666666,
+      "tpr_A2": 0.9083333333333333,
+      "tpr_joint": 0.925,
+      "mean_z_A1": 33.92625639717768,
+      "mean_z_A2": 20.180499669283865
+    },
+    "dBTD=1.2K_age=60m": {
+      "n": 120,
+      "tpr_A1": 0.8583333333333333,
+      "tpr_A2": 0.9166666666666666,
+      "tpr_joint": 0.9333333333333333,
+      "mean_z_A1": 31.354820258228887,
+      "mean_z_A2": 23.082657914137297
+    },
+    "dBTD=1.2K_age=90m": {
+      "n": 120,
+      "tpr_A1": 0.8166666666666667,
+      "tpr_A2": 0.9083333333333333,
+      "tpr_joint": 0.8916666666666667,
+      "mean_z_A1": 29.06556089999008,
+      "mean_z_A2": 22.684385937770617
+    },
+    "dBTD=1.8K_age=15m": {
+      "n": 120,
+      "tpr_A1": 0.925,
+      "tpr_A2": 0.9416666666666667,
+      "tpr_joint": 0.9333333333333333,
+      "mean_z_A1": 41.644078230773324,
+      "mean_z_A2": 28.10160068803594
+    },
+    "dBTD=1.8K_age=30m": {
+      "n": 120,
+      "tpr_A1": 0.9083333333333333,
+      "tpr_A2": 0.9166666666666666,
+      "tpr_joint": 0.9333333333333333,
+      "mean_z_A1": 45.11980116603941,
+      "mean_z_A2": 29.32335231007168
+    },
+    "dBTD=1.8K_age=60m": {
+      "n": 120,
+      "tpr_A1": 0.9333333333333333,
+      "tpr_A2": 0.9416666666666667,
+      "tpr_joint": 0.9416666666666667,
+      "mean_z_A1": 41.96419088724288,
+      "mean_z_A2": 33.23265570035014
+    },
+    "dBTD=1.8K_age=90m": {
+      "n": 120,
+      "tpr_A1": 0.925,
+      "tpr_A2": 0.9666666666666667,
+      "tpr_joint": 0.9666666666666667,
+      "mean_z_A1": 31.549373083094586,
+      "mean_z_A2": 31.75676137299375
+    }
+  },
+  "tpr_by_amp_cf": {
+    "dBTD=0.3K_low_cf_0_25": {
+      "n": 454,
+      "tpr_A1": 0.015418502202643172,
+      "tpr_A2": 0.046255506607929514,
+      "tpr_joint": 0.013215859030837005
+    },
+    "dBTD=0.3K_mid_cf_25_60": {
+      "n": 16,
+      "tpr_A1": 0.0,
+      "tpr_A2": 0.0,
+      "tpr_joint": 0.0
+    },
+    "dBTD=0.3K_high_cf_60_100": {
+      "n": 10,
+      "tpr_A1": 0.0,
+      "tpr_A2": 0.0,
+      "tpr_joint": 0.0
+    },
+    "dBTD=0.5K_low_cf_0_25": {
+      "n": 448,
+      "tpr_A1": 0.4330357142857143,
+      "tpr_A2": 0.7745535714285714,
+      "tpr_joint": 0.4732142857142857
+    },
+    "dBTD=0.5K_mid_cf_25_60": {
+      "n": 26,
+      "tpr_A1": 0.038461538461538464,
+      "tpr_A2": 0.15384615384615385,
+      "tpr_joint": 0.11538461538461539
+    },
+    "dBTD=0.5K_high_cf_60_100": {
+      "n": 6,
+      "tpr_A1": 0.0,
+      "tpr_A2": 0.0,
+      "tpr_joint": 0.0
+    },
+    "dBTD=0.8K_low_cf_0_25": {
+      "n": 459,
+      "tpr_A1": 0.8540305010893247,
+      "tpr_A2": 0.9172113289760349,
+      "tpr_joint": 0.9128540305010894
+    },
+    "dBTD=0.8K_mid_cf_25_60": {
+      "n": 8,
+      "tpr_A1": 0.125,
+      "tpr_A2": 0.375,
+      "tpr_joint": 0.25
+    },
+    "dBTD=0.8K_high_cf_60_100": {
+      "n": 13,
+      "tpr_A1": 0.15384615384615385,
+      "tpr_A2": 0.23076923076923078,
+      "tpr_joint": 0.23076923076923078
+    },
+    "dBTD=1.2K_low_cf_0_25": {
+      "n": 457,
+      "tpr_A1": 0.9059080962800875,
+      "tpr_A2": 0.936542669584245,
+      "tpr_joint": 0.9452954048140044
+    },
+    "dBTD=1.2K_mid_cf_25_60": {
+      "n": 15,
+      "tpr_A1": 0.2,
+      "tpr_A2": 0.5333333333333333,
+      "tpr_joint": 0.4666666666666667
+    },
+    "dBTD=1.2K_high_cf_60_100": {
+      "n": 8,
+      "tpr_A1": 0.0,
+      "tpr_A2": 0.0,
+      "tpr_joint": 0.0
+    },
+    "dBTD=1.8K_low_cf_0_25": {
+      "n": 455,
+      "tpr_A1": 0.9472527472527472,
+      "tpr_A2": 0.9648351648351648,
+      "tpr_joint": 0.9648351648351648
+    },
+    "dBTD=1.8K_mid_cf_25_60": {
+      "n": 21,
+      "tpr_A1": 0.5238095238095238,
+      "tpr_A2": 0.5714285714285714,
+      "tpr_joint": 0.6190476190476191
+    },
+    "dBTD=1.8K_high_cf_60_100": {
+      "n": 4,
+      "tpr_A1": 0.25,
+      "tpr_A2": 0.25,
+      "tpr_joint": 0.25
+    }
+  },
+  "positive_control_N571_control_days": [
+    {
+      "day": "2014-03-01",
+      "sensor": "MODIS",
+      "region": "andaman_north",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": -2.1876912061326013,
+      "center_delta_btd_A1": -0.014970420859754086,
+      "center_z_A2": -0.9368840201042276,
+      "center_delta_btd_A2": -0.022181570529937744,
+      "scan_max_z_A1": 3.1102402955629436,
+      "scan_max_delta_btd_A1": 0.00395392207428813,
+      "scan_best_offset_A1_km": -10.0,
+      "scan_best_dbearing_A1_deg": -5.0,
+      "scan_max_z_A2": 1.8074866012053348,
+      "scan_max_delta_btd_A2": 0.03774351874987284,
+      "scan_best_offset_A2_km": -10.0,
+      "scan_best_dbearing_A2_deg": 5.0
+    },
+    {
+      "day": "2014-03-01",
+      "sensor": "VIIRS",
+      "region": "malacca_andaman",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": -1.460060198579332,
+      "center_delta_btd_A1": -0.002626238390803337,
+      "center_z_A2": 0.08102788122792799,
+      "center_delta_btd_A2": 0.008699089288711548,
+      "scan_max_z_A1": 2.7202775065138614,
+      "scan_max_delta_btd_A1": 0.07368051260709763,
+      "scan_best_offset_A1_km": 10.0,
+      "scan_best_dbearing_A1_deg": 5.0,
+      "scan_max_z_A2": 1.3178770030639486,
+      "scan_max_delta_btd_A2": 0.12199592590332031,
+      "scan_best_offset_A2_km": 10.0,
+      "scan_best_dbearing_A2_deg": 0.0
+    },
+    {
+      "day": "2014-03-01",
+      "sensor": "VIIRS",
+      "region": "andaman_north",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": -0.25609294555155476,
+      "center_delta_btd_A1": -0.00862978771328926,
+      "center_z_A2": -0.6370375808122588,
+      "center_delta_btd_A2": -0.014347220460573832,
+      "scan_max_z_A1": 1.4001327809305903,
+      "scan_max_delta_btd_A1": -0.0013910403940826654,
+      "scan_best_offset_A1_km": -20.0,
+      "scan_best_dbearing_A1_deg": 10.0,
+      "scan_max_z_A2": 1.5872742436149996,
+      "scan_max_delta_btd_A2": 0.04349824786186218,
+      "scan_best_offset_A2_km": 0.0,
+      "scan_best_dbearing_A2_deg": -10.0
+    },
+    {
+      "day": "2014-03-06",
+      "sensor": "VIIRS",
+      "region": "malacca_andaman",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": 4.436529312080679,
+      "center_delta_btd_A1": 0.028131382539868355,
+      "center_z_A2": 1.8068388717058765,
+      "center_delta_btd_A2": 0.03739439447720846,
+      "scan_max_z_A1": 4.638314794687857,
+      "scan_max_delta_btd_A1": 0.04654175415635109,
+      "scan_best_offset_A1_km": 0.0,
+      "scan_best_dbearing_A1_deg": 5.0,
+      "scan_max_z_A2": 2.775449554125468,
+      "scan_max_delta_btd_A2": 0.05550899108250936,
+      "scan_best_offset_A2_km": 0.0,
+      "scan_best_dbearing_A2_deg": 5.0
+    },
+    {
+      "day": "2014-03-06",
+      "sensor": "VIIRS",
+      "region": "andaman_north",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": -0.14044383333743318,
+      "center_delta_btd_A1": -0.02843461185693741,
+      "center_z_A2": -0.9661642577332166,
+      "center_delta_btd_A2": -0.03916364908218384,
+      "scan_max_z_A1": 1.5005384530417343,
+      "scan_max_delta_btd_A1": -0.009224239736795425,
+      "scan_best_offset_A1_km": 0.0,
+      "scan_best_dbearing_A1_deg": 10.0,
+      "scan_max_z_A2": 1.0818235555324403,
+      "scan_max_delta_btd_A2": 0.025291929642359417,
+      "scan_best_offset_A2_km": 0.0,
+      "scan_best_dbearing_A2_deg": -10.0
+    },
+    {
+      "day": "2014-03-10",
+      "sensor": "MODIS",
+      "region": "malacca_andaman",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": -0.43058091366883594,
+      "center_delta_btd_A1": -0.006140643730759621,
+      "center_z_A2": 0.5998585978819647,
+      "center_delta_btd_A2": 0.019227494796117146,
+      "scan_max_z_A1": 5.226779713400282,
+      "scan_max_delta_btd_A1": 0.08190275728702545,
+      "scan_best_offset_A1_km": -20.0,
+      "scan_best_dbearing_A1_deg": 5.0,
+      "scan_max_z_A2": 4.597923656304677,
+      "scan_max_delta_btd_A2": 0.09195847312609355,
+      "scan_best_offset_A2_km": -20.0,
+      "scan_best_dbearing_A2_deg": 0.0
+    },
+    {
+      "day": "2014-03-10",
+      "sensor": "MODIS",
+      "region": "andaman_north",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": 2.0642009827155987,
+      "center_delta_btd_A1": -0.009005466476082802,
+      "center_z_A2": -0.6096865215518383,
+      "center_delta_btd_A2": -0.014560321966807047,
+      "scan_max_z_A1": 2.0642009827155987,
+      "scan_max_delta_btd_A1": -0.009005466476082802,
+      "scan_best_offset_A1_km": 0.0,
+      "scan_best_dbearing_A1_deg": 0.0,
+      "scan_max_z_A2": 1.3892254956732917,
+      "scan_max_delta_btd_A2": 0.03453644116719564,
+      "scan_best_offset_A2_km": 0.0,
+      "scan_best_dbearing_A2_deg": -10.0
+    },
+    {
+      "day": "2014-03-10",
+      "sensor": "VIIRS",
+      "region": "malacca_andaman",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": -0.2471185259419276,
+      "center_delta_btd_A1": 0.0029922891408205032,
+      "center_z_A2": 0.759888711253225,
+      "center_delta_btd_A2": 0.03458943963050842,
+      "scan_max_z_A1": 6.956216076400371,
+      "scan_max_delta_btd_A1": 0.13096581399440765,
+      "scan_best_offset_A1_km": -20.0,
+      "scan_best_dbearing_A1_deg": 5.0,
+      "scan_max_z_A2": 3.1634043707226716,
+      "scan_max_delta_btd_A2": 0.12794492145379385,
+      "scan_best_offset_A2_km": -20.0,
+      "scan_best_dbearing_A2_deg": 0.0
+    },
+    {
+      "day": "2014-03-10",
+      "sensor": "VIIRS",
+      "region": "andaman_north",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": 0.9150844333435366,
+      "center_delta_btd_A1": -0.020081404596567154,
+      "center_z_A2": -0.8722302779741469,
+      "center_delta_btd_A2": -0.02623884876569112,
+      "scan_max_z_A1": 2.1300681302779263,
+      "scan_max_delta_btd_A1": 0.02245085872709751,
+      "scan_best_offset_A1_km": -10.0,
+      "scan_best_dbearing_A1_deg": 0.0,
+      "scan_max_z_A2": 1.3769250857613295,
+      "scan_max_delta_btd_A2": 0.034880260626475014,
+      "scan_best_offset_A2_km": 0.0,
+      "scan_best_dbearing_A2_deg": -10.0
+    },
+    {
+      "day": "2014-03-14",
+      "sensor": "MODIS",
+      "region": "malacca_andaman",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": 0.39092878974351347,
+      "center_delta_btd_A1": 0.0010848714737221599,
+      "center_z_A2": 0.015254815419514975,
+      "center_delta_btd_A2": 0.0003050963083902995,
+      "scan_max_z_A1": 1.32607707868949,
+      "scan_max_delta_btd_A1": 0.002879887819290161,
+      "scan_best_offset_A1_km": 10.0,
+      "scan_best_dbearing_A1_deg": 0.0,
+      "scan_max_z_A2": 0.37985295057296753,
+      "scan_max_delta_btd_A2": 0.007597059011459351,
+      "scan_best_offset_A2_km": -20.0,
+      "scan_best_dbearing_A2_deg": 0.0
+    },
+    {
+      "day": "2014-03-14",
+      "sensor": "MODIS",
+      "region": "andaman_north",
+      "cf260": 0.0,
+      "cf235": 0.0,
+      "detected_joint": false,
+      "center_z_A1": 0.9276843578445042,
+      "center_delta_btd_A1": -0.012181254103779793,
+      "center_z_A2": -1.052556264881471,
+      "center_delta_btd_A2": -0.022493799527486164,
+      "scan_max_z_A1": 1.7432026177490194,
+      "scan_max_delta_btd_A1": 0.0233759768307209,
+      "scan_best_offset_A1_km": 0.0,
+      "scan_best_dbearing_A1_deg": -10.0,
+      "scan_max_z_A2": 1.190347969532013,
+      "scan_max_delta_btd_A2": 0.02380695939064026,
+      "scan_best_offset_A2_km": -10.0,
+      "scan_best_dbearing_A2_deg": 10.0
+    }
+  ]
+}
