@@ -1,5 +1,6 @@
 # MH370 MODIS/VIIRS Split-Window Contrail & Schmidt-Appleman Thermodynamic Audit (2014-03-07)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25165221.svg)](https://doi.org/10.5281/zenodo.25165221)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 > **Verdict: PHYSICALLY UNINFORMATIVE NULL (`BF_eff = 1.000`).**  
@@ -65,6 +66,14 @@ python3 src/run_model_b.py
 python3 src/calibrate_nulls.py "$LAADS_ROOT" results/calibration_nulls_and_injections.json
 python3 src/unblind_target.py "$LAADS_ROOT" results/model_b_schmidt_appleman.json results/calibration_nulls_and_injections.json results/unblind_20140307.json
 ```
+
+---
+
+## Citation
+
+If you use this code, data, or analysis, please cite:
+
+> Pinho, R. (2026). *Blind Clean-Room MODIS/VIIRS Split-Window Contrail & Schmidt-Appleman Thermodynamic Audit for MH370 (2014-03-07 18:48–19:15 UTC)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25165221 (Concept DOI: `10.5281/zenodo.25165220`)
 
 ---
 

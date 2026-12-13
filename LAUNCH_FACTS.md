@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-modis-viirs-contrails-2026
-- **Zenodo DOI:** *(pending minting)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25165221 (Concept DOI: `10.5281/zenodo.25165220`; Record: https://zenodo.org/records/25165221)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1 `VERDICT: ACCEPT`) performed by AI agents; all three pipeline stages reproduced byte-for-byte / bit-for-bit from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R1 **`VERDICT: ACCEPT`** (`5/5` pytest passed; `Model B` and `2014-03-07` unblinding byte-for-byte exact; `4,800`-trial `Model C` calibration bit-for-bit exact — see [`REFEREE_R1.md`](REFEREE_R1.md)).
